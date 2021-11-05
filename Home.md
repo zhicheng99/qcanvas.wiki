@@ -1,4 +1,4 @@
-
+Qcanvas是一个功能强大而使用简单的JS Canvas库，在线文档：http://lizhicheng99.gitee.io/qcanvas-api-1.0 https://zhicheng99.github.io/Qcanvas-API/ 能通过使用它实现在Canvas上画线、画矩形、画图片、实现动画、实现拖动、包括给元素注册各类事件等一系列功能
 
 # Qcanvas v2.0
 
