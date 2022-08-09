@@ -24,6 +24,7 @@
 | 22   | degree         | Number         | 否                   | 旋转角度（-360~360）                                         |
 | 23   | mouseenter     | Fun            | 否                   | 事件                                                         |
 | 26   | dblclick       | Fun            | 否                   | 事件                                                         |
+| 27   | step           | Number         | 否                   | 1:正向播放动画（默认）-1:反向播放动画                        |
 
 
 
