@@ -97,5 +97,5 @@
 >
 > 加载图片资源方法
 > 接收参数（url） 
-> url:资源地址（可以为字符串或数据）['http://www.abc.com/a.jpg']或'http://www.abc.com/a.jpg'
+> url:资源地址（可以为字符串或数组）['http://www.abc.com/a.jpg']或'http://www.abc.com/a.jpg'
 > 该方法返回的是一个类Promise对象  可以直接用.then 编写下一步逻辑
